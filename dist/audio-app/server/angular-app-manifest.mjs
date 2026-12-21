@@ -21,17 +21,17 @@ export default {
   {
     "renderMode": 2,
     "preload": [
-      "chunk-3RQC7ARF.js"
+      "chunk-2PA3HNFI.js"
     ],
     "route": "/homeComponent"
   }
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    "index.csr.html": {size: 24802, hash: "8cff7ba900a9e5c8", text: () => import("./assets-chunks/index.csr.html.mjs").then(m => m.default)},
-    "index.server.html": {size: 17135, hash: "e76daa5e3050a130", text: () => import("./assets-chunks/index.server.html.mjs").then(m => m.default)},
-    "login/index.html": {size: 100905, hash: "dce2ba8889861f28", text: () => import("./assets-chunks/login/index.html.mjs").then(m => m.default)},
-    "signup/index.html": {size: 114070, hash: "8dcd0e6d04bf984f", text: () => import("./assets-chunks/signup/index.html.mjs").then(m => m.default)},
-    "homeComponent/index.html": {size: 95519, hash: "faf23a98537f7a9d", text: () => import("./assets-chunks/homeComponent/index.html.mjs").then(m => m.default)}
+    "index.csr.html": {size: 24802, hash: "30a3df4d4d7fc7da", text: () => import("./assets-chunks/index.csr.html.mjs").then(m => m.default)},
+    "index.server.html": {size: 17135, hash: "f5cb35e743e4a95e", text: () => import("./assets-chunks/index.server.html.mjs").then(m => m.default)},
+    "login/index.html": {size: 100905, hash: "ce2524357e5c4ecf", text: () => import("./assets-chunks/login/index.html.mjs").then(m => m.default)},
+    "signup/index.html": {size: 114070, hash: "38c7977c3c073b9b", text: () => import("./assets-chunks/signup/index.html.mjs").then(m => m.default)},
+    "homeComponent/index.html": {size: 95760, hash: "5ac68d1bbb8b77d9", text: () => import("./assets-chunks/homeComponent/index.html.mjs").then(m => m.default)}
   },
 };
